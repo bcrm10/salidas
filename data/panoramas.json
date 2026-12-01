@@ -1,77 +1,77 @@
 {
-  "generado": "2026-11-23",
+  "generado": "2026-12-01",
   "ideas": [
     {
-      "titulo": "Atardecer en Cerro Santa Lucía",
-      "descripcion": "Suban al mirador a ver la puesta de sol sobre Santiago gratis.",
-      "costo_aprox": 0,
-      "momento": "tardecita"
-    },
-    {
-      "titulo": "Ciclopaseo nocturno por Providencia",
-      "descripcion": "Recorran en bicicleta las calles cerradas al tráfico una noche de verano.",
-      "costo_aprox": 0,
-      "momento": "tardecita"
-    },
-    {
-      "titulo": "Degustación de cerezas de temporada",
-      "descripcion": "Compren cerezas frescas en la feria y pruébenlas juntos en una plaza.",
-      "costo_aprox": 4000,
-      "momento": "cualquiera"
-    },
-    {
-      "titulo": "Noche de juegos de mesa",
-      "descripcion": "Jueguen cartas o juegos de mesa en casa con snacks caseros compartidos.",
-      "costo_aprox": 3000,
-      "momento": "tardecita"
-    },
-    {
-      "titulo": "Concierto gratuito en el GAM",
-      "descripcion": "Revisen la cartelera del Centro Cultural Gabriela Mistral y asistan a una función sin costo.",
-      "costo_aprox": 0,
+      "titulo": "Picnic con frutas de verano",
+      "descripcion": "Comprar sandía y duraznos frescos para un picnic en el Parque Araucano.",
+      "costo_aprox": 8000,
       "momento": "fin de semana"
     },
     {
-      "titulo": "Amanecer en el San Cristóbal",
-      "descripcion": "Suban temprano caminando al cerro para ver la ciudad despertar.",
-      "costo_aprox": 0,
-      "momento": "fin de semana"
-    },
-    {
-      "titulo": "Completos en fuente de soda",
-      "descripcion": "Compartan completos italianos clásicos en una fuente de soda de barrio.",
+      "titulo": "Tarde en piscina municipal",
+      "descripcion": "Refrescarse en una piscina pública de barrio en pleno inicio del verano.",
       "costo_aprox": 6000,
-      "momento": "cualquiera"
-    },
-    {
-      "titulo": "Tarde en Quinta Normal",
-      "descripcion": "Paseen entre árboles centenarios y jueguen en el pasto del parque.",
-      "costo_aprox": 0,
       "momento": "fin de semana"
     },
     {
-      "titulo": "Noche de pizza casera",
-      "descripcion": "Preparen juntos una pizza casera con ingredientes sencillos de despensa.",
+      "titulo": "Mercado navideño al aire libre",
+      "descripcion": "Recorrer los puestos navideños del Parque Bustamante y comprar algún dulce.",
       "costo_aprox": 5000,
       "momento": "tardecita"
     },
     {
-      "titulo": "Feria de flores de primavera",
-      "descripcion": "Visiten una feria de flores de temporada y elijan una planta pequeña.",
-      "costo_aprox": 3000,
+      "titulo": "Caminata atardecer Parque Forestal",
+      "descripcion": "Pasear tomados de la mano bajo los árboles mientras cae el sol.",
+      "costo_aprox": 0,
+      "momento": "tardecita"
+    },
+    {
+      "titulo": "Museo Precolombino gratis",
+      "descripcion": "Visitar las salas del museo en su horario de entrada liberada.",
+      "costo_aprox": 0,
       "momento": "fin de semana"
     },
     {
-      "titulo": "Bici por Parque Bicentenario",
-      "descripcion": "Anden en bicicleta entre los jardines floridos del parque en primavera.",
-      "costo_aprox": 0,
+      "titulo": "Spa casero para dos",
+      "descripcion": "Hacerse mascarillas y masajes relajantes con productos caseros en casa.",
+      "costo_aprox": 9000,
       "momento": "cualquiera"
     },
     {
-      "titulo": "Karaoke casero con playlist",
-      "descripcion": "Armen una playlist de verano y canten karaoke improvisado en el living.",
+      "titulo": "Anticuchos en feria Franklin",
+      "descripcion": "Comer anticuchos y mote con huesillo en la feria del barrio Franklin.",
+      "costo_aprox": 6000,
+      "momento": "fin de semana"
+    },
+    {
+      "titulo": "Maratón de series con palomitas",
+      "descripcion": "Ver capítulos seguidos de una serie nueva con palomitas caseras recién hechas.",
+      "costo_aprox": 3000,
+      "momento": "cualquiera"
+    },
+    {
+      "titulo": "Recorrido fotográfico Barrio Italia",
+      "descripcion": "Fotografiar fachadas coloridas y tiendas de diseño caminando por el barrio.",
       "costo_aprox": 0,
+      "momento": "fin de semana"
+    },
+    {
+      "titulo": "Helados artesanales de temporada",
+      "descripcion": "Probar sabores nuevos de helado artesanal en una heladería del barrio.",
+      "costo_aprox": 6000,
       "momento": "tardecita"
+    },
+    {
+      "titulo": "Clase de cóctel sin alcohol",
+      "descripcion": "Preparar mocktails frutales de verano siguiendo un video tutorial en casa.",
+      "costo_aprox": 10000,
+      "momento": "cualquiera"
+    },
+    {
+      "titulo": "Compras en feria libre veraniega",
+      "descripcion": "Recorrer una feria libre comprando verduras y frutas de la estación.",
+      "costo_aprox": 5000,
+      "momento": "fin de semana"
     }
   ]
 }
