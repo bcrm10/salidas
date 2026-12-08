@@ -1,77 +1,77 @@
 {
-  "generado": "2026-12-01",
+  "generado": "2026-12-08",
   "ideas": [
     {
-      "titulo": "Picnic con frutas de verano",
-      "descripcion": "Comprar sandía y duraznos frescos para un picnic en el Parque Araucano.",
-      "costo_aprox": 8000,
+      "titulo": "Cerro San Cristóbal en funicular",
+      "descripcion": "Suban al cerro y disfruten la vista panorámica de Santiago con luz de verano.",
+      "costo_aprox": 4000,
       "momento": "fin de semana"
     },
     {
-      "titulo": "Tarde en piscina municipal",
-      "descripcion": "Refrescarse en una piscina pública de barrio en pleno inicio del verano.",
-      "costo_aprox": 6000,
-      "momento": "fin de semana"
-    },
-    {
-      "titulo": "Mercado navideño al aire libre",
-      "descripcion": "Recorrer los puestos navideños del Parque Bustamante y comprar algún dulce.",
-      "costo_aprox": 5000,
-      "momento": "tardecita"
-    },
-    {
-      "titulo": "Caminata atardecer Parque Forestal",
-      "descripcion": "Pasear tomados de la mano bajo los árboles mientras cae el sol.",
-      "costo_aprox": 0,
-      "momento": "tardecita"
-    },
-    {
-      "titulo": "Museo Precolombino gratis",
-      "descripcion": "Visitar las salas del museo en su horario de entrada liberada.",
-      "costo_aprox": 0,
-      "momento": "fin de semana"
-    },
-    {
-      "titulo": "Spa casero para dos",
-      "descripcion": "Hacerse mascarillas y masajes relajantes con productos caseros en casa.",
-      "costo_aprox": 9000,
-      "momento": "cualquiera"
-    },
-    {
-      "titulo": "Anticuchos en feria Franklin",
-      "descripcion": "Comer anticuchos y mote con huesillo en la feria del barrio Franklin.",
-      "costo_aprox": 6000,
-      "momento": "fin de semana"
-    },
-    {
-      "titulo": "Maratón de series con palomitas",
-      "descripcion": "Ver capítulos seguidos de una serie nueva con palomitas caseras recién hechas.",
+      "titulo": "Noche de juegos de mesa",
+      "descripcion": "Organicen una noche con juegos de mesa propios o prestados y snacks caseros.",
       "costo_aprox": 3000,
+      "momento": "tardecita"
+    },
+    {
+      "titulo": "Bicicleta por Parque Bicentenario",
+      "descripcion": "Recorran en bici los senderos y lagunas del parque en Vitacura al atardecer.",
+      "costo_aprox": 0,
+      "momento": "tardecita"
+    },
+    {
+      "titulo": "Cena de verano en terraza casera",
+      "descripcion": "Preparen una cena liviana con ensaladas y vino barato en su terraza o balcón.",
+      "costo_aprox": 10000,
+      "momento": "tardecita"
+    },
+    {
+      "titulo": "Visita al Parque Araucano",
+      "descripcion": "Caminen entre árboles nativos y disfruten las áreas verdes gratuitas del parque.",
+      "costo_aprox": 0,
       "momento": "cualquiera"
     },
     {
-      "titulo": "Recorrido fotográfico Barrio Italia",
-      "descripcion": "Fotografiar fachadas coloridas y tiendas de diseño caminando por el barrio.",
+      "titulo": "Clase gratuita de yoga urbano",
+      "descripcion": "Busquen clases gratuitas de yoga al aire libre en parques durante diciembre.",
       "costo_aprox": 0,
       "momento": "fin de semana"
     },
     {
-      "titulo": "Helados artesanales de temporada",
-      "descripcion": "Probar sabores nuevos de helado artesanal en una heladería del barrio.",
+      "titulo": "Completos en pleno verano",
+      "descripcion": "Prueben completos italianos en un local tradicional de barrio a bajo precio.",
       "costo_aprox": 6000,
-      "momento": "tardecita"
-    },
-    {
-      "titulo": "Clase de cóctel sin alcohol",
-      "descripcion": "Preparar mocktails frutales de verano siguiendo un video tutorial en casa.",
-      "costo_aprox": 10000,
       "momento": "cualquiera"
     },
     {
-      "titulo": "Compras en feria libre veraniega",
-      "descripcion": "Recorrer una feria libre comprando verduras y frutas de la estación.",
+      "titulo": "Noche de cine en el patio",
+      "descripcion": "Proyecten una película con proyector casero o laptop en el patio o living.",
+      "costo_aprox": 0,
+      "momento": "tardecita"
+    },
+    {
+      "titulo": "Caminata nocturna de verano",
+      "descripcion": "Paseen de noche por las calles iluminadas del centro disfrutando el calor veraniego.",
+      "costo_aprox": 0,
+      "momento": "tardecita"
+    },
+    {
+      "titulo": "Visita a Parque de las Esculturas",
+      "descripcion": "Recorran gratis este parque junto al río Mapocho con arte al aire libre.",
+      "costo_aprox": 0,
+      "momento": "cualquiera"
+    },
+    {
+      "titulo": "Tarde de pintura improvisada",
+      "descripcion": "Compren materiales económicos y pinten juntos escenas de verano en casa.",
       "costo_aprox": 5000,
-      "momento": "fin de semana"
+      "momento": "cualquiera"
+    },
+    {
+      "titulo": "Jugo natural en feria de verano",
+      "descripcion": "Compartan un jugo natural fresco en alguna feria libre cercana de diciembre.",
+      "costo_aprox": 2000,
+      "momento": "cualquiera"
     }
   ]
 }
